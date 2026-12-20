@@ -73,7 +73,7 @@ Task4_RockPaperScissors/
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/vyshu2301/CodSoft-Python-RockPaperScissors.git
 ```
 
 **2. Navigate to the project directory**
@@ -147,6 +147,14 @@ B.Tech – Computer Science and Engineering (AI & ML)
 **CodSoft – Python Programming Internship**
 
 Project: Task 4 – Rock-Paper-Scissors Game
+
+## 🔗 GitHub Repository
+
+**Repository:** [CodSoft-Python-RockPaperScissors](https://github.com/vyshu2301/CodSoft-Python-RockPaperScissors)
+
+**Clone URL:**
+
+`https://github.com/vyshu2301/CodSoft-Python-RockPaperScissors.git`
 
 ---
 
